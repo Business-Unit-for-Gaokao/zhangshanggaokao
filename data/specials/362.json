@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-11-01 11:48:50",
+  "update_time": "2026-12-01 23:40:29",
   "school_id": "362",
   "school_name": "大理大学",
   "source_url": "https://static-data.gaokao.cn/www/2.0/school/362/pc_special.json?a=www.gaokao.cn",
-  "time": "2026-11-01 02:05:59",
-  "md5": "4b3fe0c3400873cc69b3551d953e53b7",
+  "time": "2026-12-02 02:06:15",
+  "md5": "5b04f71463a68a54d0e72338c7225149",
   "group_keys": [
     "1"
   ],
@@ -17,7 +17,7 @@
     "3",
     "4"
   ],
-  "special_group_count": 35,
+  "special_group_count": 34,
   "nation_feature_count": 2,
   "educational_strength": {
     "num_doctor": "1",
@@ -1415,32 +1415,6 @@
           "code": "1302"
         },
         {
-          "id": "18712",
-          "school_id": "362",
-          "special_id": "325",
-          "nation_feature": "2",
-          "province_feature": "2",
-          "is_important": "2",
-          "limit_year": "四年",
-          "year": "2022",
-          "level3_weight": "0",
-          "nation_first_class": "2",
-          "xueke_rank": "0",
-          "xueke_rank_score": "",
-          "ruanke_rank": "9999",
-          "ruanke_level": "",
-          "is_video": 2,
-          "special_name": "音乐表演",
-          "special_type": "1",
-          "type_name": "本科(普通)",
-          "level3_name": "音乐与舞蹈学类",
-          "level3_code": "122",
-          "level2_name": "艺术学",
-          "level2_id": "14",
-          "level2_code": "13",
-          "code": "1302"
-        },
-        {
           "id": "18708",
           "school_id": "362",
           "special_id": "342",
@@ -1493,32 +1467,6 @@
           "code": "1305"
         },
         {
-          "id": "18729",
-          "school_id": "362",
-          "special_id": "340",
-          "nation_feature": "2",
-          "province_feature": "2",
-          "is_important": "2",
-          "limit_year": "四年",
-          "year": "2022",
-          "level3_weight": "0",
-          "nation_first_class": "2",
-          "xueke_rank": "0",
-          "xueke_rank_score": "",
-          "ruanke_rank": "9999",
-          "ruanke_level": "",
-          "is_video": 2,
-          "special_name": "动画",
-          "special_type": "1",
-          "type_name": "本科(普通)",
-          "level3_name": "戏剧与影视学类",
-          "level3_code": "123",
-          "level2_name": "艺术学",
-          "level2_id": "14",
-          "level2_code": "13",
-          "code": "1303"
-        },
-        {
           "id": "18710",
           "school_id": "362",
           "special_id": "35",
@@ -1569,6 +1517,32 @@
           "level2_id": "6",
           "level2_code": "04",
           "code": "0402"
+        },
+        {
+          "id": "2181662",
+          "school_id": "362",
+          "special_id": "329",
+          "nation_feature": "2",
+          "province_feature": "2",
+          "is_important": "2",
+          "limit_year": "四年",
+          "year": "2022",
+          "level3_weight": "0",
+          "nation_first_class": "2",
+          "xueke_rank": "0",
+          "xueke_rank_score": "",
+          "ruanke_rank": "9999",
+          "ruanke_level": "",
+          "is_video": 2,
+          "special_name": "舞蹈学",
+          "special_type": "1",
+          "type_name": "本科(普通)",
+          "level3_name": "音乐与舞蹈学类",
+          "level3_code": "122",
+          "level2_name": "艺术学",
+          "level2_id": "14",
+          "level2_code": "13",
+          "code": "1302"
         },
         {
           "id": "170531",
@@ -3222,9 +3196,9 @@
             "code": "1302"
           },
           {
-            "id": "18712",
+            "id": "2181662",
             "school_id": "362",
-            "special_id": "325",
+            "special_id": "329",
             "nation_feature": "2",
             "province_feature": "2",
             "is_important": "2",
@@ -3237,7 +3211,7 @@
             "ruanke_rank": "9999",
             "ruanke_level": "",
             "is_video": 2,
-            "special_name": "音乐表演",
+            "special_name": "舞蹈学",
             "special_type": "1",
             "type_name": "本科(普通)",
             "level3_name": "音乐与舞蹈学类",
@@ -3246,39 +3220,6 @@
             "level2_id": "14",
             "level2_code": "13",
             "code": "1302"
-          }
-        ]
-      },
-      {
-        "level3_weight": "0",
-        "code": "1303",
-        "name": "戏剧与影视学类(本)",
-        "special": [
-          {
-            "id": "18729",
-            "school_id": "362",
-            "special_id": "340",
-            "nation_feature": "2",
-            "province_feature": "2",
-            "is_important": "2",
-            "limit_year": "四年",
-            "year": "2022",
-            "level3_weight": "0",
-            "nation_first_class": "2",
-            "xueke_rank": "0",
-            "xueke_rank_score": "",
-            "ruanke_rank": "9999",
-            "ruanke_level": "",
-            "is_video": 2,
-            "special_name": "动画",
-            "special_type": "1",
-            "type_name": "本科(普通)",
-            "level3_name": "戏剧与影视学类",
-            "level3_code": "123",
-            "level2_name": "艺术学",
-            "level2_id": "14",
-            "level2_code": "13",
-            "code": "1303"
           }
         ]
       },

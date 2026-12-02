@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-11-01 11:45:29",
+  "update_time": "2026-12-01 23:37:13",
   "school_id": "79",
   "school_name": "天津师范大学",
   "source_url": "https://static-data.gaokao.cn/www/2.0/school/79/pc_special.json?a=www.gaokao.cn",
-  "time": "2026-11-01 02:06:35",
-  "md5": "8dfb028870892d817edf865a02d2e545",
+  "time": "2026-12-02 02:06:55",
+  "md5": "ae38bc87c05a41b1beb6eeee861b5800",
   "group_keys": [
     "1",
     "2"
@@ -2211,7 +2211,7 @@
           "xueke_rank_score": "",
           "ruanke_rank": "9999",
           "ruanke_level": "",
-          "is_video": 2,
+          "is_video": 1,
           "special_name": "智能科学与技术",
           "special_type": "1",
           "type_name": "本科(普通)",
@@ -3741,7 +3741,7 @@
             "xueke_rank_score": "",
             "ruanke_rank": "9999",
             "ruanke_level": "",
-            "is_video": 2,
+            "is_video": 1,
             "special_name": "智能科学与技术",
             "special_type": "1",
             "type_name": "本科(普通)",

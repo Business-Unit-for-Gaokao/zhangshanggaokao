@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-11-01 11:49:19",
+  "update_time": "2026-12-01 23:40:56",
   "school_id": "403",
   "school_name": "湘南学院",
   "source_url": "https://static-data.gaokao.cn/www/2.0/school/403/pc_special.json?a=www.gaokao.cn",
-  "time": "2026-11-01 02:05:54",
-  "md5": "b27c764bedb69a6afb51e4389f3e33ff",
+  "time": "2026-12-02 02:06:10",
+  "md5": "7d893589b2784d6dfbe21bb353bc6931",
   "group_keys": [
     "1"
   ],
@@ -17,7 +17,7 @@
     "3",
     "4"
   ],
-  "special_group_count": 28,
+  "special_group_count": 30,
   "nation_feature_count": 2,
   "educational_strength": {
     "num_doctor": "0",
@@ -1467,6 +1467,32 @@
           "code": "0402"
         },
         {
+          "id": "2172648",
+          "school_id": "403",
+          "special_id": "8759",
+          "nation_feature": "2",
+          "province_feature": "2",
+          "is_important": "2",
+          "limit_year": "四年",
+          "year": "2022",
+          "level3_weight": "0",
+          "nation_first_class": "2",
+          "xueke_rank": "0",
+          "xueke_rank_score": "",
+          "ruanke_rank": "9999",
+          "ruanke_level": "",
+          "is_video": 2,
+          "special_name": "养老服务管理",
+          "special_type": "1",
+          "type_name": "本科(普通)",
+          "level3_name": "公共管理类",
+          "level3_code": "115",
+          "level2_name": "管理学",
+          "level2_id": "13",
+          "level2_code": "12",
+          "code": "1204"
+        },
+        {
           "id": "2012914",
           "school_id": "403",
           "special_id": "268",
@@ -1491,6 +1517,32 @@
           "level2_id": "12",
           "level2_code": "10",
           "code": "1003"
+        },
+        {
+          "id": "2175739",
+          "school_id": "403",
+          "special_id": "1151",
+          "nation_feature": "2",
+          "province_feature": "2",
+          "is_important": "2",
+          "limit_year": "四年",
+          "year": "2022",
+          "level3_weight": "0",
+          "nation_first_class": "2",
+          "xueke_rank": "0",
+          "xueke_rank_score": "",
+          "ruanke_rank": "9999",
+          "ruanke_level": "",
+          "is_video": 2,
+          "special_name": "新能源材料与器件",
+          "special_type": "1",
+          "type_name": "本科(普通)",
+          "level3_name": "材料类",
+          "level3_code": "66",
+          "level2_name": "工学",
+          "level2_id": "10",
+          "level2_code": "08",
+          "code": "0804"
         }
       ],
       "2": [],
@@ -1969,6 +2021,39 @@
             "level2_id": "10",
             "level2_code": "08",
             "code": "0802"
+          }
+        ]
+      },
+      {
+        "level3_weight": "0",
+        "code": "0804",
+        "name": "材料类(本)",
+        "special": [
+          {
+            "id": "2175739",
+            "school_id": "403",
+            "special_id": "1151",
+            "nation_feature": "2",
+            "province_feature": "2",
+            "is_important": "2",
+            "limit_year": "四年",
+            "year": "2022",
+            "level3_weight": "0",
+            "nation_first_class": "2",
+            "xueke_rank": "0",
+            "xueke_rank_score": "",
+            "ruanke_rank": "9999",
+            "ruanke_level": "",
+            "is_video": 2,
+            "special_name": "新能源材料与器件",
+            "special_type": "1",
+            "type_name": "本科(普通)",
+            "level3_name": "材料类",
+            "level3_code": "66",
+            "level2_name": "工学",
+            "level2_id": "10",
+            "level2_code": "08",
+            "code": "0804"
           }
         ]
       },
@@ -2540,6 +2625,39 @@
             "level2_id": "13",
             "level2_code": "12",
             "code": "1202"
+          }
+        ]
+      },
+      {
+        "level3_weight": "0",
+        "code": "1204",
+        "name": "公共管理类(本)",
+        "special": [
+          {
+            "id": "2172648",
+            "school_id": "403",
+            "special_id": "8759",
+            "nation_feature": "2",
+            "province_feature": "2",
+            "is_important": "2",
+            "limit_year": "四年",
+            "year": "2022",
+            "level3_weight": "0",
+            "nation_first_class": "2",
+            "xueke_rank": "0",
+            "xueke_rank_score": "",
+            "ruanke_rank": "9999",
+            "ruanke_level": "",
+            "is_video": 2,
+            "special_name": "养老服务管理",
+            "special_type": "1",
+            "type_name": "本科(普通)",
+            "level3_name": "公共管理类",
+            "level3_code": "115",
+            "level2_name": "管理学",
+            "level2_id": "13",
+            "level2_code": "12",
+            "code": "1204"
           }
         ]
       },

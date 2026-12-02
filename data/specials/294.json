@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-11-01 11:48:01",
+  "update_time": "2026-12-01 23:39:41",
   "school_id": "294",
   "school_name": "广东医科大学",
   "source_url": "https://static-data.gaokao.cn/www/2.0/school/294/pc_special.json?a=www.gaokao.cn",
-  "time": "2026-11-01 02:06:07",
-  "md5": "9970a774df60e53c8151b7aec73bfb7d",
+  "time": "2026-12-02 02:06:24",
+  "md5": "8415e019803a08ccdd79b5fd59914dd3",
   "group_keys": [
     "1"
   ],
@@ -18,7 +18,7 @@
     "4"
   ],
   "special_group_count": 18,
-  "nation_feature_count": 4,
+  "nation_feature_count": 5,
   "educational_strength": {
     "num_doctor": "1",
     "num_doctor2": "0",
@@ -28,7 +28,7 @@
     "gbh_num": "0",
     "a_subject": "0",
     "dualclass": 0,
-    "nation_feature": 4
+    "nation_feature": 5
   },
   "data": {
     "1": [
@@ -1361,6 +1361,32 @@
           "level2_id": "12",
           "level2_code": "10",
           "code": "1008"
+        },
+        {
+          "id": "156902",
+          "school_id": "294",
+          "special_id": "267",
+          "nation_feature": "1",
+          "province_feature": "2",
+          "is_important": "2",
+          "limit_year": "五年",
+          "year": "2022",
+          "level3_weight": "0",
+          "nation_first_class": "1",
+          "xueke_rank": "0",
+          "xueke_rank_score": "C",
+          "ruanke_rank": "9999",
+          "ruanke_level": "",
+          "is_video": 2,
+          "special_name": "临床医学（湛江校区）",
+          "special_type": "1",
+          "type_name": "本科(普通)",
+          "level3_name": "临床医学类",
+          "level3_code": "102",
+          "level2_name": "医学",
+          "level2_id": "12",
+          "level2_code": "10",
+          "code": "1002"
         }
       ],
       "2": [],
@@ -1725,6 +1751,32 @@
             "ruanke_level": "",
             "is_video": 1,
             "special_name": "儿科学",
+            "special_type": "1",
+            "type_name": "本科(普通)",
+            "level3_name": "临床医学类",
+            "level3_code": "102",
+            "level2_name": "医学",
+            "level2_id": "12",
+            "level2_code": "10",
+            "code": "1002"
+          },
+          {
+            "id": "156902",
+            "school_id": "294",
+            "special_id": "267",
+            "nation_feature": "1",
+            "province_feature": "2",
+            "is_important": "2",
+            "limit_year": "五年",
+            "year": "2022",
+            "level3_weight": "0",
+            "nation_first_class": "1",
+            "xueke_rank": "0",
+            "xueke_rank_score": "C",
+            "ruanke_rank": "9999",
+            "ruanke_level": "",
+            "is_video": 2,
+            "special_name": "临床医学（湛江校区）",
             "special_type": "1",
             "type_name": "本科(普通)",
             "level3_name": "临床医学类",
@@ -2539,6 +2591,33 @@
         "level2_id": "12",
         "level2_code": "10",
         "code": "1010"
+      },
+      {
+        "id": "156902",
+        "school_id": "294",
+        "special_id": "267",
+        "nation_feature": "1",
+        "province_feature": "2",
+        "is_important": "2",
+        "limit_year": "五年",
+        "year": "2022",
+        "level3_weight": "0",
+        "nation_first_class": "1",
+        "xueke_rank": "0",
+        "xueke_rank_score": "C",
+        "ruanke_rank": "9999",
+        "ruanke_level": "",
+        "is_video": 2,
+        "special_name": "临床医学（湛江校区）",
+        "special_type": "1",
+        "type_name": "本科(普通)",
+        "level3_name": "临床医学类",
+        "level3_id": "102",
+        "level3_code": "102",
+        "level2_name": "医学",
+        "level2_id": "12",
+        "level2_code": "10",
+        "code": "1002"
       }
     ],
     "educational_strength": {
@@ -2550,7 +2629,7 @@
       "gbh_num": "0",
       "a_subject": "0",
       "dualclass": 0,
-      "nation_feature": 4
+      "nation_feature": 5
     }
   },
   "items": [
